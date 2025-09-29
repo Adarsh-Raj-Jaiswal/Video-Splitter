@@ -138,8 +138,4 @@ This project is released under the MIT License. See `LICENSE` for details.
 
 ## Author
 
-`Adarsh Raj Jaiswal` (you) — feel free to edit the author line.
-
----
-
-If you want, I can also produce a short `README` (one-paragraph) or add a `requirements.txt` and a small PowerShell/Bash wrapper for Windows/macOS automation — tell me which you prefer.
+`Adarsh Raj Jaiswal`
